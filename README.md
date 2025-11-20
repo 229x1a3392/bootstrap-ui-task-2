@@ -1,41 +1,39 @@
-🌐 Bootstrap UI Task 2
+# 🌐 Bootstrap 5 UI Task 2
 
-This project is a responsive UI built using Bootstrap 5 as part of my internship Task 2 – Front-End Skill Assessment.
-It includes modern UI components and multiple pages (Home, About, Contact) using Nunjucks templates, custom styles, and JavaScript for interactive functionality.
+This project is a responsive multi-page website built using **Bootstrap 5** as part of my internship Task 2.
+It showcases modern UI design with clean layouts and includes **reusable components** and a **contact form** integrated via **Formspree**.
 
-🛠️ Technologies Used
+---
 
-HTML5
+## 🛠️ Technologies Used
 
-CSS3
+* HTML5
+* CSS3
+* Bootstrap 5
+* Bootstrap Icons
+* Formspree (for contact form handling)
+* Nunjucks (template engine for reusable components)
+* Gulp (task runner for building the project)
 
-Bootstrap 5
+---
 
-JavaScript (ES6)
+## 📄 Pages Included
 
-Nunjucks (template engine)
+1. **Home Page** – Navbar, Hero section, Info Cards, and Footer
+2. **About Page** – Project and personal introduction
+3. **Contact Page** – Functional contact form connected via Formspree
+4. **Reusable Components** – Navbar, Footer, Cards, Modal, Forms
 
-Gulp (task runner for building the project)
+---
 
-📄 Pages / Components Included
+## 🌍 Live Demo
 
-Home Page – Hero section, Info Cards, Navbar, Footer
+🔗 **GitHub Repository:** [https://github.com/229x1a3392/bootstrap-ui-task-2](https://github.com/229x1a3392/bootstrap-ui-task-2)
+🌐 **Live Website:** [https://229x1a3392.github.io/bootstrap-ui-task-2/](https://229x1a3392.github.io/bootstrap-ui-task-2/)
 
-About Page – Team and project information
+---
 
-Contact Page – Contact form with responsive layout
+## 👩‍💻 Author
 
-Reusable Components – Navbar, Footer, Cards, Modal, Forms
-
-Fully responsive layout for desktop, tablet, and mobile
-
-🌍 Live Demo
-
-🔗 GitHub Repository: https://github.com/229x1a3392/bootstrap-ui-task-2
-
-🌐 Live Website: https://229x1a3392.github.io/bootstrap-ui-task-2/
-
-👩‍💻 Author
-
-S. Jahnavi
-📧 Email: 229x1a3392@gmail.com
+**S. Jahnavi**
+📧 Email: [229x1a3392@gmail.com](mailto:229x1a3392@gmail.com)
